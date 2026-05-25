@@ -137,7 +137,7 @@ The naming distinguishes the *runtime*, not the *identity*:
 ### VPS Layout
 
 ```
-VPS: 213.199.32.18 (Ubuntu 24.04, Contabo)
+VPS: $VPS_HOST (Ubuntu 24.04, Contabo)
 ├── User: openclaw (SSH alias: vps)
 │   ├── Gregor / OpenClaw services
 │   └── ~/scripts/                     # Pipeline sender scripts (pai-submit.sh, etc.)
@@ -954,7 +954,7 @@ Bun.serve HTTP server on localhost:3456 with REST API (8 endpoints) + SSE real-t
 | Property | Value |
 |----------|-------|
 | Provider | Contabo |
-| IP | 213.199.32.18 |
+| IP | $VPS_HOST |
 | OS | Ubuntu 24.04 |
 | Shared with | Gregor/OpenClaw (user: `openclaw`) |
 
@@ -973,7 +973,7 @@ ssh vps
 SSH config (`~/.ssh/config`):
 ```
 Host isidore_cloud
-    HostName 213.199.32.18
+    HostName $VPS_HOST
     User isidore_cloud
     Port 22
     IdentityFile ~/.ssh/id_ed25519_isidore_cloud

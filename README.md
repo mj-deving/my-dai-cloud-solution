@@ -6,6 +6,8 @@
 
 ---
 
+![Architecture diagram: Telegram/Channels/SSH → bridge → claude CLI → SQLite memory + guardrails + A2A pipeline](docs/diagrams/architecture.png)
+
 ## The Problem
 
 Claude Code is powerful — but it lives in your terminal. Close the lid and it's gone. You can't message it from your phone on the train. You can't have it running background tasks while you sleep. You can't hand it a project and check back tomorrow.
@@ -14,7 +16,7 @@ Claude Code is powerful — but it lives in your terminal. Close the lid and it'
 
 A cloud runtime that deploys Claude Code to a VPS as a 24/7 AI agent, accessible over Telegram, Claude Channels, and Remote Control. Persistent memory, context injection, autonomous scheduling, and inter-agent collaboration — turning a local dev tool into an always-available assistant.
 
-**Architecture:** Migrating from a custom Telegram bridge to Claude Channels as the primary access surface. Channels provides native interactive sessions with permission relay and efficient hook invocation — eliminating the need for 6600 lines of custom middleware.
+**Architecture:** Migrating from a custom Telegram bridge to Claude Channels as the primary access surface. Channels provides native interactive sessions with permission relay and efficient hook invocation — eliminating the need for ~785 lines of custom middleware (bridge.ts, post-decomposition).
 
 **Migration plan (2026-04-18):** Retirement is a 4-move additive migration, NOT a big-bang switchover. See [`docs/roadmap.md`](docs/roadmap.md) for per-move status and [`docs/decisions/0001-retire-bridge-additively.md`](docs/decisions/0001-retire-bridge-additively.md) for the decision rationale. Grammy shutdown (Move 4) is GATED on Anthropic resolving [claude-code#36477](https://github.com/anthropics/claude-code/issues/36477).
 
@@ -75,7 +77,7 @@ The project is transitioning from a monolithic bridge to standalone services:
 - **Pipeline** — Cross-agent task queue with priority sorting, concurrent dispatch
 - **Guardrails** — Pre-execution authorization, injection scanning (18 patterns)
 
-412 tests across 32 files. Type-checked with `tsc --noEmit`.
+461 tests across 36 files. Type-checked with `tsc --noEmit`.
 
 ## Quick Start
 
@@ -105,7 +107,7 @@ For full VPS deployment (systemd services, SSH setup, DAI hooks), see [ARCHITECT
 ### Development
 
 ```bash
-bun test              # 412 tests across 32 files
+bun test              # 461 tests across 36 files
 npx tsc --noEmit      # type check
 bun run src/bridge.ts # run bridge locally
 ```
@@ -124,7 +126,7 @@ No Docker. No Kubernetes. No cloud functions. Just a VPS and systemd.
 ## Project Structure
 
 ```
-src/                   # Bridge source (6600 LOC, being decomposed)
+src/                   # Bridge source (bridge.ts ~785 LOC post-decomposition)
   bridge.ts            # Entry point — wires Telegram + pipeline + orchestrator
   telegram.ts          # Grammy bot: auth, 30+ commands, statusline
   claude.ts            # Claude CLI wrapper: --resume, stream-json
@@ -132,7 +134,7 @@ src/                   # Bridge source (6600 LOC, being decomposed)
   pipeline.ts          # Inter-agent task queue (bridge-coupled, disabled on VPS)
   mcp/                 # MCP servers: pai-memory (8 tools), pai-context (2 tools)
   hooks/               # Claude Code hooks for VPS
-  __tests__/           # 412 tests across 32 files
+  __tests__/           # 461 tests across 36 files
 
 standalone/            # Extracted services (bridge-independent)
   pipeline-watcher.ts  # Poll → validate → dispatch → ack (~320 lines)

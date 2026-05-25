@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+  <style>
+    text { font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', 'Courier New', monospace; fill: #e2e8f0; }
+  </style>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <marker id="arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arr-orange" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#f97316"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#10b981"/>
+    </marker>
+    <marker id="arr-purple" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#a855f7"/>
+    </marker>
+    <marker id="arr-gray" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#6b7280"/>
+    </marker>
+    <filter id="glow-purple" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="700" fill="url(#bg-grad)"/>
+  <text x="480" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#e2e8f0" letter-spacing="0.05em">DAI CLOUD SOLUTION — SYSTEM ARCHITECTURE</text>
+  <line x1="40" y1="42" x2="920" y2="42" stroke="#334155" stroke-width="1"/>
+  <text x="15" y="90" font-size="10" fill="#475569" transform="rotate(-90,15,90)">INPUT</text>
+  <rect x="60" y="58" width="120" height="48" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="120" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#93c5fd">Telegram</text>
+  <text x="120" y="96" text-anchor="middle" font-size="10" fill="#64748b">@IsidoreCloudBot</text>
+  <rect x="220" y="58" width="130" height="48" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="285" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#93c5fd">Claude Channels</text>
+  <text x="285" y="96" text-anchor="middle" font-size="10" fill="#64748b">@isidore_channel_bot</text>
+  <rect x="390" y="58" width="110" height="48" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="445" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#93c5fd">SSH + tmux</text>
+  <text x="445" y="96" text-anchor="middle" font-size="10" fill="#64748b">deep work</text>
+  <rect x="540" y="58" width="120" height="48" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="600" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">Remote Control</text>
+  <text x="600" y="96" text-anchor="middle" font-size="10" fill="#475569">pending</text>
+  <rect x="700" y="58" width="120" height="48" rx="6" fill="#1c1917" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="760" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#fdba74">Scheduler</text>
+  <text x="760" y="96" text-anchor="middle" font-size="10" fill="#64748b">cron / daily tasks</text>
+  <text x="15" y="205" font-size="10" fill="#475569" transform="rotate(-90,15,205)">SERVICES</text>
+  <rect x="50" y="155" width="260" height="90" rx="8" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="180" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="#c4b5fd">bridge.ts  (Grammy)</text>
+  <rect x="62" y="180" width="72" height="28" rx="4" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1"/>
+  <text x="98" y="199" text-anchor="middle" font-size="10" fill="#c4b5fd">auth</text>
+  <rect x="144" y="180" width="72" height="28" rx="4" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1"/>
+  <text x="180" y="199" text-anchor="middle" font-size="10" fill="#c4b5fd">formatter</text>
+  <rect x="226" y="180" width="72" height="28" rx="4" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1"/>
+  <text x="262" y="199" text-anchor="middle" font-size="10" fill="#c4b5fd">scheduler</text>
+  <text x="180" y="234" text-anchor="middle" font-size="9" fill="#475569">30+ commands  |  session mgmt  |  mode manager</text>
+  <rect x="340" y="155" width="180" height="90" rx="8" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="430" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="#93c5fd">Claude Channels</text>
+  <text x="430" y="191" text-anchor="middle" font-size="10" fill="#64748b">native interactive session</text>
+  <text x="430" y="207" text-anchor="middle" font-size="10" fill="#64748b">MCP: pai-memory + pai-context</text>
+  <text x="430" y="223" text-anchor="middle" font-size="10" fill="#64748b">DAI hooks  |  access.json</text>
+  <rect x="550" y="155" width="170" height="90" rx="8" fill="#1c1917" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="635" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="#fdba74">Pipeline Watcher</text>
+  <text x="635" y="191" text-anchor="middle" font-size="10" fill="#64748b">standalone daemon</text>
+  <text x="635" y="207" text-anchor="middle" font-size="10" fill="#64748b">Zod validate  |  inject scan</text>
+  <text x="635" y="223" text-anchor="middle" font-size="10" fill="#64748b">SIGKILL timeout</text>
+  <rect x="750" y="155" width="165" height="90" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="832" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="#e2e8f0">Dashboard</text>
+  <text x="832" y="191" text-anchor="middle" font-size="10" fill="#64748b">22 routes  |  port 3456</text>
+  <text x="832" y="207" text-anchor="middle" font-size="10" fill="#64748b">bearer auth  |  SSE</text>
+  <text x="832" y="223" text-anchor="middle" font-size="10" fill="#64748b">A2A JSON-RPC 2.0</text>
+  <text x="15" y="330" font-size="10" fill="#475569" transform="rotate(-90,15,330)">CORE</text>
+  <rect x="50" y="292" width="150" height="65" rx="8" fill="#1c1917" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="125" y="313" text-anchor="middle" font-size="11" font-weight="700" fill="#fca5a5">Guardrails</text>
+  <text x="125" y="330" text-anchor="middle" font-size="10" fill="#64748b">injection scan</text>
+  <text x="125" y="346" text-anchor="middle" font-size="10" fill="#64748b">18 patterns  |  pre-auth</text>
+  <rect x="225" y="285" width="510" height="80" rx="8" fill="#1e1b4b" stroke="#a855f7" stroke-width="2" filter="url(#glow-purple)"/>
+  <text x="480" y="310" text-anchor="middle" font-size="14" font-weight="700" fill="#c4b5fd">claude CLI</text>
+  <text x="350" y="335" text-anchor="middle" font-size="11" fill="#94a3b8">--resume (session)   |</text>
+  <text x="480" y="335" text-anchor="middle" font-size="11" fill="#94a3b8">  -p (one-shot)   |</text>
+  <text x="610" y="335" text-anchor="middle" font-size="11" fill="#94a3b8">  --channels</text>
+  <text x="480" y="353" text-anchor="middle" font-size="10" fill="#64748b">hooks  |  MCP  |  skills  |  CLAUDE.md</text>
+  <rect x="760" y="292" width="155" height="65" rx="8" fill="#052e16" stroke="#059669" stroke-width="1.5"/>
+  <text x="837" y="313" text-anchor="middle" font-size="11" font-weight="700" fill="#6ee7b7">Context Injection</text>
+  <text x="837" y="330" text-anchor="middle" font-size="10" fill="#64748b">topic-based retrieval</text>
+  <text x="837" y="346" text-anchor="middle" font-size="10" fill="#64748b">budget-aware alloc</text>
+  <text x="15" y="465" font-size="10" fill="#475569" transform="rotate(-90,15,465)">STORAGE</text>
+  <rect x="50" y="420" width="200" height="75" rx="8" fill="#052e16" stroke="#059669" stroke-width="1.5"/>
+  <text x="150" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#6ee7b7">SQLite Memory</text>
+  <text x="150" y="460" text-anchor="middle" font-size="10" fill="#64748b">episodic + semantic  |  FTS5</text>
+  <text x="150" y="476" text-anchor="middle" font-size="10" fill="#64748b">importance scoring  |  DAG summarization</text>
+  <text x="150" y="492" text-anchor="middle" font-size="9" fill="#475569">memory.db</text>
+  <rect x="280" y="420" width="160" height="75" rx="8" fill="#052e16" stroke="#059669" stroke-width="1.5"/>
+  <text x="360" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#6ee7b7">Session Store</text>
+  <text x="360" y="460" text-anchor="middle" font-size="10" fill="#64748b">active-session-id</text>
+  <text x="360" y="476" text-anchor="middle" font-size="10" fill="#64748b">session summaries</text>
+  <text x="360" y="492" text-anchor="middle" font-size="9" fill="#475569">~/.claude/</text>
+  <rect x="470" y="420" width="160" height="75" rx="8" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="550" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#c4b5fd">MCP Servers</text>
+  <text x="550" y="460" text-anchor="middle" font-size="10" fill="#64748b">pai-memory (8 tools)</text>
+  <text x="550" y="476" text-anchor="middle" font-size="10" fill="#64748b">pai-context (2 tools)</text>
+  <text x="550" y="492" text-anchor="middle" font-size="9" fill="#475569">.mcp.json auto-load</text>
+  <rect x="660" y="420" width="255" height="75" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,2"/>
+  <text x="787" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#94a3b8">Cross-Agent Pipeline</text>
+  <text x="787" y="460" text-anchor="middle" font-size="10" fill="#64748b">/var/lib/pai-pipeline/</text>
+  <text x="787" y="476" text-anchor="middle" font-size="10" fill="#64748b">tasks/  results/  ack/  workflows/</text>
+  <text x="787" y="492" text-anchor="middle" font-size="9" fill="#475569">openclaw (Gregor) &lt;-&gt; isidore_cloud  |  DAG</text>
+  <rect x="50" y="565" width="860" height="100" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="70" y="585" font-size="11" font-weight="700" fill="#64748b">LEGEND</text>
+  <line x1="120" y1="600" x2="165" y2="600" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="172" y="604" font-size="10" fill="#94a3b8">primary data flow</text>
+  <line x1="310" y1="600" x2="355" y2="600" stroke="#f97316" stroke-width="2" marker-end="url(#arr-orange)"/>
+  <text x="362" y="604" font-size="10" fill="#94a3b8">control / trigger</text>
+  <line x1="490" y1="600" x2="535" y2="600" stroke="#10b981" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="542" y="604" font-size="10" fill="#94a3b8">memory I/O</text>
+  <line x1="660" y1="600" x2="705" y2="600" stroke="#a855f7" stroke-width="2" marker-end="url(#arr-purple)"/>
+  <text x="712" y="604" font-size="10" fill="#94a3b8">claude invocation</text>
+  <line x1="120" y1="635" x2="165" y2="635" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-gray)"/>
+  <text x="172" y="639" font-size="10" fill="#94a3b8">async / cross-agent</text>
+  <text x="360" y="639" font-size="9" fill="#475569">Runtime: Bun  |  Bot: Grammy  |  DB: SQLite  |  Validation: Zod  |  Process: systemd + tmux</text>
+  <path d="M 120,106 L 120,155" stroke="#3b82f6" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
+  <path d="M 285,106 L 285,155" stroke="#3b82f6" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
+  <path d="M 445,106 L 445,160 L 445,285" stroke="#3b82f6" stroke-width="1.5" fill="none" marker-end="url(#arr-blue)"/>
+  <path d="M 760,106 L 760,155" stroke="#f97316" stroke-width="1.5" fill="none" marker-end="url(#arr-orange)"/>
+  <path d="M 180,245 L 180,270 L 340,270 L 340,285" stroke="#a855f7" stroke-width="1.5" fill="none" marker-end="url(#arr-purple)"/>
+  <rect x="207" y="261" width="76" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="245" y="272" text-anchor="middle" font-size="9" fill="#c4b5fd">claude --resume</text>
+  <path d="M 430,245 L 430,285" stroke="#a855f7" stroke-width="1.5" fill="none" marker-end="url(#arr-purple)"/>
+  <rect x="434" y="256" width="72" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="470" y="267" text-anchor="middle" font-size="9" fill="#c4b5fd">--channels</text>
+  <path d="M 635,245 L 635,270 L 530,270 L 530,285" stroke="#a855f7" stroke-width="1.5" fill="none" marker-end="url(#arr-purple)"/>
+  <rect x="563" y="261" width="44" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="585" y="272" text-anchor="middle" font-size="9" fill="#c4b5fd">claude -p</text>
+  <path d="M 200,325 L 225,325" stroke="#ef4444" stroke-width="1.5" fill="none" marker-end="url(#arr-orange)"/>
+  <rect x="200" y="314" width="28" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="214" y="325" text-anchor="middle" font-size="9" fill="#fca5a5">gate</text>
+  <path d="M 760,325 L 735,325" stroke="#10b981" stroke-width="1.5" fill="none" marker-end="url(#arr-green)"/>
+  <rect x="737" y="314" width="28" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="751" y="325" text-anchor="middle" font-size="9" fill="#6ee7b7">inject</text>
+  <path d="M 370,365 L 370,395 L 150,395 L 150,420" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arr-green)"/>
+  <!-- memory read path removed - see context injection path below -->
+  <path d="M 440,365 L 440,395 L 360,395 L 360,420" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arr-green)"/>
+  <path d="M 550,365 L 550,420" stroke="#a855f7" stroke-width="1.5" fill="none" marker-end="url(#arr-purple)"/>
+  <path d="M 720,245 L 720,395 L 787,395 L 787,420" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,2" fill="none" marker-end="url(#arr-gray)"/>
+  <path d="M 870,245 L 870,395 L 850,395 L 850,420" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,2" fill="none" marker-end="url(#arr-gray)"/>
+  <path d="M 310,200 L 750,200" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,2" fill="none" marker-end="url(#arr-gray)"/>
+  <rect x="500" y="191" width="50" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="525" y="202" text-anchor="middle" font-size="9" fill="#94a3b8">monitor</text>
+  <!-- SQLite Memory -> Context Injection: route inside viewBox -->
+  <path d="M 250,460 L 905,460 L 905,325 L 915,325" stroke="#10b981" stroke-width="1" stroke-dasharray="5,3" fill="none" marker-end="url(#arr-green)"/>
+  <rect x="540" y="451" width="70" height="14" rx="2" fill="#0f0f1a" opacity="0.95"/>
+  <text x="575" y="462" text-anchor="middle" font-size="9" fill="#6ee7b7">mem read</text>
+</svg>

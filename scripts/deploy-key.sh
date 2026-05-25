@@ -26,4 +26,4 @@ ssh "$VPS_HOST" "sudo mkdir -p /home/isidore_cloud/.ssh && \
 
 echo ""
 echo "Testing SSH as isidore_cloud..."
-ssh -o ConnectTimeout=10 -i "$HOME/.ssh/id_ed25519_isidore_cloud" isidore_cloud@213.199.32.18 'echo "SSH as isidore_cloud: OK" && whoami && sudo whoami'
+ssh -o ConnectTimeout=10 -i "$HOME/.ssh/id_ed25519_isidore_cloud" isidore_cloud@"${VPS_HOST}" 'echo "SSH as isidore_cloud: OK" && whoami && sudo whoami'
